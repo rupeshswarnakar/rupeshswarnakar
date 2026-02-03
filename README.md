@@ -1,16 +1,16 @@
-## Hi there 👋
+👋 Hi, I’m Rupesh Swarnakar
 
-<!--
-**rupeshswarnakar/rupeshswarnakar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master’s student in Applied Data Science at Indiana University – Indianapolis
+🧪 Background in Biochemistry & Life Sciences
+💡 Aspiring Data Scientist passionate about using Data and AI to improve Healthcare outcomes
 
-Here are some ideas to get you started:
+Tools that I use are Python, R and Sql with knowledge of various Data Science related libraries.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently taking course: Natural language processing with Deep Learning. Actively, learning various Data Engineering tools.
+
+Reach me via:
+- Email: rswarna@iu.edu
+- LinkedIn: www.linkedin.com/in/rupeshswarnakar
+
+
+
