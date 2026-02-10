@@ -1,4 +1,4 @@
-👋 Hi, I’m Rupesh Swarnakar
+Hi, I’m Rupesh Swarnakar 👋 
 
 🎓 Master’s student in Applied Data Science at Indiana University – Indianapolis
 🧪 Background in Biochemistry & Life Sciences
