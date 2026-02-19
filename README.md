@@ -4,9 +4,11 @@ Hi, I’m Rupesh Swarnakar 👋
 🧪 Background in Biochemistry & Life Sciences
 💡 Aspiring Data Scientist passionate about using Data and AI to improve Healthcare outcomes
 
-Tools that I use are Python, R and Sql with knowledge of various Data Science related libraries.
-
-Currently taking course: Natural language processing with Deep Learning. Actively, learning various Data Engineering tools.
+**Languages:** Python, SQL, R  
+**Data:** Pandas, NumPy, BigQuery 
+**ML/NLP:** scikit-learn, Transformers, PyTorch
+**Visualization:** Plotly, Dash, Matplotlib, Tableau
+**Cloud/Dev:** Git, Docker, Linux, GCP
 
 Reach me via:
 - Email: rswarna@iu.edu
